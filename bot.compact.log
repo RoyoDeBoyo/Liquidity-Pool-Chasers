@@ -1,0 +1,407 @@
+2026-06-29 09:00:00,654 - INFO - Starting LP-Trade Bot on Base Network
+2026-06-29 09:00:01,114 - INFO - No active token ID found. Will perform initial mint.
+2026-06-29 09:00:02,025 - INFO - Current Pool Tick: -201900 | Price: ~1650.00 USDC/WETH
+2026-06-29 09:00:02,759 - INFO - --- REBALANCE TRIGGERED ---
+2026-06-29 09:00:03,281 - INFO - Estimated Rebalance Gas Cost: 0.000006 ETH
+2026-06-29 09:00:04,250 - INFO - Current balances - WETH: 0.0200, USDC: 33.10
+2026-06-29 09:00:04,228 - INFO - Targeting ~0.0200 WETH balance for symmetric mint.
+2026-06-29 09:00:05,142 - INFO - Balances are roughly symmetric, skipping swap.
+2026-06-29 09:00:08,754 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-06-29 09:00:09,104 - INFO - Minting new position from tick -202120 to -201680...
+2026-06-29 09:00:10,824 - INFO - Mint TX: 0x2d1026706d7e805da846a32c3bb81e3c29b62179273c8eb5bb682575ec87a171
+2026-06-29 09:00:10,410 - INFO - Successfully minted new NFT: 5201692
+2026-06-29 09:01:10,000 - INFO - [COMPACTED] 737 in-range polls over 12h16m (until 2026-06-29 21:17:10) | tick -202198..-201759 | price ~1601.56..1673.43 USDC/WETH | bounds [-202120,-201680]
+2026-06-29 21:18:10,083 - INFO - Current Pool Tick: -202167 | Price: ~1606.53 USDC/WETH
+2026-06-29 21:18:10,046 - WARNING - Price out of bounds! Current: -202167. Bounds: [-202120, -201680]
+2026-06-29 21:18:11,971 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-06-29 21:18:11,656 - INFO - --- REBALANCE TRIGGERED ---
+2026-06-29 21:18:12,789 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-06-29 21:18:13,654 - INFO - Approx Accrued Fees Value: 0.000043 ETH
+2026-06-29 21:18:14,031 - INFO - Decreasing 100% liquidity for token 5201692...
+2026-06-29 21:18:15,441 - INFO - Decrease Liquidity TX: 0xf99f7c9e215edfe6a4aabc4b3a7e38e74319cd75aa65fef9f02ce76b119ff903
+2026-06-29 21:18:16,137 - INFO - Collecting fees for token 5201692...
+2026-06-29 21:18:17,428 - INFO - Collect Fees TX: 0x8bcb1c16b92ce8343cbab46c1114afe44aa5c9af9f0ba3d90f871f5c471360ea
+2026-06-29 21:18:17,420 - INFO - Fees earned on closed position 5201692: 0.00006997 WETH + 0.4174 USDC (~0.000330 ETH)
+2026-06-29 21:18:22,513 - INFO - Waiting for RPC nodes to sync balances...
+2026-06-29 21:18:23,793 - INFO - Current balances - WETH: 0.0248, USDC: 42.33
+2026-06-29 21:18:23,626 - INFO - Targeting ~0.0256 WETH balance for symmetric mint.
+2026-06-29 21:18:24,942 - INFO - Swapping 1.21 USDC to WETH...
+2026-06-29 21:18:25,666 - INFO - Swap TX: 0xf146afca5eab8f67897996fafb893ccb49192be8f6688437717713daf3405dff
+2026-06-29 21:18:28,204 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-06-29 21:18:29,774 - INFO - Minting new position from tick -202387 to -201947...
+2026-06-29 21:18:30,314 - INFO - Mint TX: 0x9a912715d51cf591093a9ef4e863a5e850a965cda2c354fa708c7e8a908b713e
+2026-06-29 21:18:30,415 - INFO - Successfully minted new NFT: 5202746
+2026-06-29 21:18:31,945 - INFO - Sleeping for 60 seconds...
+2026-06-29 21:19:31,000 - INFO - [COMPACTED] 1495 in-range polls over 24h54m (until 2026-06-30 22:13:31) | tick -202273..-201876 | price ~1589.59..1653.96 USDC/WETH | bounds [-202387,-201947]
+2026-06-30 22:14:31,541 - INFO - Current Pool Tick: -201935 | Price: ~1644.24 USDC/WETH
+2026-06-30 22:14:31,089 - WARNING - Price out of bounds! Current: -201935. Bounds: [-202387, -201947]
+2026-06-30 22:14:32,495 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-06-30 22:14:32,741 - INFO - --- REBALANCE TRIGGERED ---
+2026-06-30 22:14:33,705 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-06-30 22:14:34,868 - INFO - Approx Accrued Fees Value: 0.000044 ETH
+2026-06-30 22:14:35,324 - INFO - Decreasing 100% liquidity for token 5202746...
+2026-06-30 22:14:36,584 - INFO - Decrease Liquidity TX: 0x8b4fff5796030e36dd1ab60698299a03aac056aaff14f4eaed19a06ab2480ac5
+2026-06-30 22:14:37,620 - INFO - Collecting fees for token 5202746...
+2026-06-30 22:14:38,015 - INFO - Collect Fees TX: 0xc539a18d2f7be96953b162e0f46af9a43461ec30912ae139096a6698ae384583
+2026-06-30 22:14:38,104 - INFO - Fees earned on closed position 5202746: 0.00033624 WETH + 0.3402 USDC (~0.000543 ETH)
+2026-06-30 22:14:43,211 - INFO - Waiting for RPC nodes to sync balances...
+2026-06-30 22:14:44,555 - INFO - Current balances - WETH: 0.0272, USDC: 46.27
+2026-06-30 22:14:44,358 - INFO - Targeting ~0.0276 WETH balance for symmetric mint.
+2026-06-30 22:14:45,562 - INFO - Balances are roughly symmetric, skipping swap.
+2026-06-30 22:14:48,326 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-06-30 22:14:49,277 - INFO - Minting new position from tick -202155 to -201715...
+2026-06-30 22:14:50,410 - INFO - Mint TX: 0x497529ae140f13c12dc5eb9a62e42e3e9ef7748bc5aaef02f3bfe59b43c3a29e
+2026-06-30 22:14:50,244 - INFO - Successfully minted new NFT: 5204839
+2026-06-30 22:14:51,561 - INFO - Sleeping for 60 seconds...
+2026-06-30 22:15:51,000 - INFO - [COMPACTED] 962 in-range polls over 16h1m (until 2026-07-01 14:16:51) | tick -202047..-201659 | price ~1625.92..1690.25 USDC/WETH | bounds [-202155,-201715]
+2026-07-01 14:17:51,286 - INFO - Current Pool Tick: -201664 | Price: ~1689.40 USDC/WETH
+2026-07-01 14:17:51,899 - WARNING - Price out of bounds! Current: -201664. Bounds: [-202155, -201715]
+2026-07-01 14:17:52,442 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-01 14:17:52,215 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-01 14:17:53,625 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-01 14:17:54,821 - ERROR - Error in execution loop: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+Traceback (most recent call last):
+  File "main.py", line 244, in main
+    tx_mint, new_token_id, gas_mint = client.mint_position(
+  File "uniswap_client.py", line 176, in mint_position
+    tx_hash, gas_mint = self._sign_and_send(tx)
+  File "uniswap_client.py", line 219, in _sign_and_send
+    tx_hash = self.w3.eth.send_raw_transaction(signed_tx.rawTransaction)
+ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+2026-07-01 14:18:54,325 - INFO - Current Pool Tick: -201664 | Price: ~1689.40 USDC/WETH
+2026-07-01 14:18:54,905 - WARNING - Price out of bounds! Current: -201664. Bounds: [-202155, -201715]
+2026-07-01 14:18:55,698 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-01 14:18:56,968 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-01 14:18:57,463 - INFO - Approx Accrued Fees Value: 0.000070 ETH
+2026-07-01 14:18:58,279 - INFO - Decreasing 100% liquidity for token 5204839...
+2026-07-01 14:18:59,196 - INFO - Decrease Liquidity TX: 0x7aa6ea040f005dfc220e3bcbc503eb6e0708b62977fb18f606c38f5652424878
+2026-07-01 14:19:00,868 - INFO - Collecting fees for token 5204839...
+2026-07-01 14:19:01,941 - INFO - Collect Fees TX: 0x08e0d1add83efb1718dea0c6a207d2765a9230fd0a873f7a1a72e3e3211ca241
+2026-07-01 14:19:01,625 - INFO - Fees earned on closed position 5204839: 0.00028479 WETH + 0.0423 USDC (~0.000310 ETH)
+2026-07-01 14:19:06,641 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-01 14:19:07,442 - INFO - Current balances - WETH: 0.0204, USDC: 32.44
+2026-07-01 14:19:07,067 - INFO - Targeting ~0.0198 WETH balance for symmetric mint.
+2026-07-01 14:19:08,104 - INFO - Swapping 1.03 USDC to WETH...
+2026-07-01 14:19:09,630 - INFO - Swap TX: 0x119cc3d70eced3a0ea63302648bdfe5741149db944f9a9b04171db6662a6feaa
+2026-07-01 14:19:12,306 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-01 14:19:13,428 - INFO - Minting new position from tick -201884 to -201444...
+2026-07-01 14:19:14,903 - INFO - Mint TX: 0xa53e1f7077e67fac6c50b02b0349e6b106695785a756058304c3a69e7bb5d234
+2026-07-01 14:19:14,813 - INFO - Successfully minted new NFT: 5205774
+2026-07-01 14:19:15,943 - INFO - Account Value | Wallet: 0.0024 WETH + 4.32 USDC + 0.016359 ETH(native) | In-Position: 0.0102 WETH + 16.40 USDC | TOTAL: 0.041140 ETH (~$69.50)
+2026-07-01 14:19:15,047 - INFO - Discord webhook sent successfully.
+2026-07-01 14:19:16,781 - INFO - Sleeping for 60 seconds...
+2026-07-01 14:20:16,000 - INFO - [COMPACTED] 719 in-range polls over 11h58m (until 2026-07-02 02:18:16) | tick -201889..-201452 | price ~1651.82..1725.60 USDC/WETH | bounds [-201884,-201444]
+2026-07-02 02:19:16,246 - INFO - Current Pool Tick: -201914 | Price: ~1647.69 USDC/WETH
+2026-07-02 02:19:16,275 - WARNING - Price out of bounds! Current: -201914. Bounds: [-201884, -201444]
+2026-07-02 02:19:17,087 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-02 02:19:17,583 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-02 02:19:18,578 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-02 02:19:19,809 - ERROR - Error in execution loop: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+Traceback (most recent call last):
+  File "main.py", line 244, in main
+    tx_mint, new_token_id, gas_mint = client.mint_position(
+  File "uniswap_client.py", line 176, in mint_position
+    tx_hash, gas_mint = self._sign_and_send(tx)
+  File "uniswap_client.py", line 219, in _sign_and_send
+    tx_hash = self.w3.eth.send_raw_transaction(signed_tx.rawTransaction)
+ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+2026-07-02 02:20:19,495 - INFO - Current Pool Tick: -201914 | Price: ~1647.69 USDC/WETH
+2026-07-02 02:20:19,046 - WARNING - Price out of bounds! Current: -201914. Bounds: [-201884, -201444]
+2026-07-02 02:20:20,049 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-02 02:20:21,322 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-02 02:20:22,769 - INFO - Approx Accrued Fees Value: 0.000088 ETH
+2026-07-02 02:20:23,289 - INFO - Decreasing 100% liquidity for token 5205774...
+2026-07-02 02:20:24,962 - INFO - Decrease Liquidity TX: 0xc6acb43ad340cf1954e227645ae4a9bd1c7624f30492f3ea59528bb225e8f8e4
+2026-07-02 02:20:25,126 - INFO - Collecting fees for token 5205774...
+2026-07-02 02:20:26,218 - INFO - Collect Fees TX: 0xf1b9cd4ebab2de81170439c5c27ce2beee3253cd6ca2aaf6f38e14f46a1c1bdf
+2026-07-02 02:20:26,975 - INFO - Fees earned on closed position 5205774: 0.00003785 WETH + 0.5221 USDC (~0.000355 ETH)
+2026-07-02 02:20:31,776 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-02 02:20:32,700 - INFO - Current balances - WETH: 0.0164, USDC: 26.51
+2026-07-02 02:20:32,433 - INFO - Targeting ~0.0163 WETH balance for symmetric mint.
+2026-07-02 02:20:33,276 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-02 02:20:36,258 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-02 02:20:37,650 - INFO - Minting new position from tick -202134 to -201694...
+2026-07-02 02:20:38,514 - INFO - Mint TX: 0x52428c29ed68512da956bdff5dbc0624aa04e4fa3d80e4e3166d5c6b660bb099
+2026-07-02 02:20:38,716 - INFO - Successfully minted new NFT: 5206684
+2026-07-02 02:20:39,997 - INFO - Account Value | Wallet: 0.0040 WETH + 2.78 USDC + 0.017035 ETH(native) | In-Position: 0.0084 WETH + 13.17 USDC | TOTAL: 0.039147 ETH (~$64.50)
+2026-07-02 02:20:39,783 - INFO - Discord webhook sent successfully.
+2026-07-02 02:20:40,343 - INFO - Sleeping for 60 seconds...
+2026-07-02 02:21:40,000 - INFO - [COMPACTED] 742 in-range polls over 12h21m (until 2026-07-02 14:42:40) | tick -202146..-201768 | price ~1609.91..1671.92 USDC/WETH | bounds [-202134,-201694]
+2026-07-02 14:43:40,723 - INFO - Current Pool Tick: -202137 | Price: ~1611.36 USDC/WETH
+2026-07-02 14:43:40,485 - WARNING - Price out of bounds! Current: -202137. Bounds: [-202134, -201694]
+2026-07-02 14:43:41,363 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-02 14:43:41,319 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-02 14:43:42,858 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-02 14:43:43,978 - INFO - Approx Accrued Fees Value: 0.000077 ETH
+2026-07-02 14:43:44,170 - INFO - Decreasing 100% liquidity for token 5206684...
+2026-07-02 14:43:45,670 - INFO - Decrease Liquidity TX: 0x84def83db50bebd66cb506eb609a3b80818fc18810fef5f31b04542d31e1a386
+2026-07-02 14:43:46,628 - INFO - Collecting fees for token 5206684...
+2026-07-02 14:43:47,714 - INFO - Collect Fees TX: 0x0aa5b0cd1264825e186d5098b3ae2e232525a0506be2796491c9584ad7686598
+2026-07-02 14:43:47,363 - INFO - Fees earned on closed position 5206684: 0.00016507 WETH + 0.0645 USDC (~0.000205 ETH)
+2026-07-02 14:43:52,592 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-02 14:43:53,372 - INFO - Current balances - WETH: 0.0231, USDC: 39.90
+2026-07-02 14:43:53,357 - INFO - Targeting ~0.0239 WETH balance for symmetric mint.
+2026-07-02 14:43:54,790 - INFO - Swapping 1.32 USDC to WETH...
+2026-07-02 14:43:55,607 - INFO - Swap TX: 0xe51c46db96a82686e8135f4eabc1a3b05dfaa35b95e50eedcf78bafc9173dd8c
+2026-07-02 14:43:58,029 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-02 14:43:59,167 - INFO - Minting new position from tick -202357 to -201917...
+2026-07-02 14:44:00,936 - INFO - Mint TX: 0x59644a1294bec5e0465992576d274b0f5b3fc6fce73c4a4ca9dc2bf0757bba0c
+2026-07-02 14:44:00,661 - INFO - Successfully minted new NFT: 5207400
+2026-07-02 14:44:01,184 - INFO - Account Value | Wallet: 0.0022 WETH + 0.74 USDC + 0.016039 ETH(native) | In-Position: 0.0112 WETH + 19.76 USDC | TOTAL: 0.042201 ETH (~$68.00)
+2026-07-02 14:44:01,435 - INFO - Discord webhook sent successfully.
+2026-07-02 14:44:02,154 - INFO - Sleeping for 60 seconds...
+2026-07-02 14:45:02,000 - INFO - [COMPACTED] 533 in-range polls over 8h52m (until 2026-07-02 23:37:02) | tick -202279..-201839 | price ~1588.64..1660.10 USDC/WETH | bounds [-202357,-201917]
+2026-07-02 23:38:02,441 - INFO - Current Pool Tick: -201846 | Price: ~1658.93 USDC/WETH
+2026-07-02 23:38:02,379 - WARNING - Price out of bounds! Current: -201846. Bounds: [-202357, -201917]
+2026-07-02 23:38:03,373 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-02 23:38:03,921 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-02 23:38:04,947 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-02 23:38:05,137 - INFO - Approx Accrued Fees Value: 0.000087 ETH
+2026-07-02 23:38:06,329 - INFO - Decreasing 100% liquidity for token 5207400...
+2026-07-02 23:38:07,390 - INFO - Decrease Liquidity TX: 0x743fa37b7e81eefd250e1bf42b2880fd4c6e99a7d4a01b322d567550f3a23ccd
+2026-07-02 23:38:08,713 - INFO - Collecting fees for token 5207400...
+2026-07-02 23:38:09,617 - INFO - Collect Fees TX: 0xf4a539b5d8f258c67b2ae38011b35000ac90b256f56b34b5e54e013993b553f6
+2026-07-02 23:38:09,345 - INFO - Fees earned on closed position 5207400: 0.00007123 WETH + 0.3718 USDC (~0.000295 ETH)
+2026-07-02 23:38:14,960 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-02 23:38:15,465 - INFO - Current balances - WETH: 0.0199, USDC: 32.28
+2026-07-02 23:38:15,950 - INFO - Targeting ~0.0197 WETH balance for symmetric mint.
+2026-07-02 23:38:16,674 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-02 23:38:19,561 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-02 23:38:20,851 - INFO - Minting new position from tick -202066 to -201626...
+2026-07-02 23:38:21,972 - INFO - Mint TX: 0xce32a7b47f6c1b1f32ac69a4e69dcdc2f0f3afc9f9116295a1019c6b1d5b163e
+2026-07-02 23:38:21,913 - INFO - Successfully minted new NFT: 5208560
+2026-07-02 23:38:22,046 - INFO - Account Value | Wallet: 0.0016 WETH + 4.43 USDC + 0.019906 ETH(native) | In-Position: 0.0100 WETH + 16.29 USDC | TOTAL: 0.044007 ETH (~$73.00)
+2026-07-02 23:38:22,944 - INFO - Discord webhook sent successfully.
+2026-07-02 23:38:23,390 - INFO - Sleeping for 60 seconds...
+2026-07-02 23:39:23,000 - INFO - [COMPACTED] 521 in-range polls over 8h40m (until 2026-07-03 08:19:23) | tick -202128..-201747 | price ~1612.81..1675.44 USDC/WETH | bounds [-202066,-201626]
+2026-07-03 08:20:23,475 - INFO - Current Pool Tick: -202127 | Price: ~1612.97 USDC/WETH
+2026-07-03 08:20:23,665 - WARNING - Price out of bounds! Current: -202127. Bounds: [-202066, -201626]
+2026-07-03 08:20:24,826 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-03 08:20:24,939 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-03 08:20:25,349 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-03 08:20:26,971 - INFO - Approx Accrued Fees Value: 0.000035 ETH
+2026-07-03 08:20:27,481 - INFO - Decreasing 100% liquidity for token 5208560...
+2026-07-03 08:20:28,203 - INFO - Decrease Liquidity TX: 0xfc4fa2fa288897aa76b96ad88d6496ba6e53976a5fb7cf8ea48283cc0268fe8d
+2026-07-03 08:20:29,272 - INFO - Collecting fees for token 5208560...
+2026-07-03 08:20:30,445 - INFO - Collect Fees TX: 0x1df3fdca3453b11283843d61103a89d7778b740a75c60528f337d77e55783079
+2026-07-03 08:20:30,395 - INFO - Fees earned on closed position 5208560: 0.00021128 WETH + 0.3638 USDC (~0.000437 ETH)
+2026-07-03 08:20:35,456 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-03 08:20:36,218 - INFO - Current balances - WETH: 0.0232, USDC: 36.22
+2026-07-03 08:20:36,237 - INFO - Targeting ~0.0228 WETH balance for symmetric mint.
+2026-07-03 08:20:37,102 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-03 08:20:40,867 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-03 08:20:41,083 - INFO - Minting new position from tick -202347 to -201907...
+2026-07-03 08:20:42,373 - INFO - Mint TX: 0xdee4cc086fdaa0fce6b42c5c66abc8797cf072e0cbbc0fded2d8b78b8f55761c
+2026-07-03 08:20:42,778 - INFO - Successfully minted new NFT: 5209156
+2026-07-03 08:20:43,537 - INFO - Account Value | Wallet: 0.0030 WETH + 1.37 USDC + 0.022309 ETH(native) | In-Position: 0.0117 WETH + 17.75 USDC | TOTAL: 0.048810 ETH (~$78.73)
+2026-07-03 08:20:43,954 - INFO - Discord webhook sent successfully.
+2026-07-03 08:20:44,261 - INFO - Sleeping for 60 seconds...
+2026-07-03 08:21:44,000 - INFO - [COMPACTED] 112 in-range polls over 1h51m (until 2026-07-03 10:12:44) | tick -202361..-202116 | price ~1575.67..1614.74 USDC/WETH | bounds [-202347,-201907]
+2026-07-03 10:13:44,793 - INFO - Current Pool Tick: -202351 | Price: ~1577.24 USDC/WETH
+2026-07-03 10:13:44,321 - WARNING - Price out of bounds! Current: -202351. Bounds: [-202347, -201907]
+2026-07-03 10:13:45,948 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-03 10:13:45,910 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-03 10:13:46,058 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-03 10:13:47,031 - INFO - Approx Accrued Fees Value: 0.000048 ETH
+2026-07-03 10:13:48,341 - INFO - Decreasing 100% liquidity for token 5209156...
+2026-07-03 10:13:49,705 - INFO - Decrease Liquidity TX: 0xb397ffc6cd7975a5ac232204df2410f5149bb2159a3121065cf3892942e853f7
+2026-07-03 10:13:50,290 - INFO - Collecting fees for token 5209156...
+2026-07-03 10:13:51,977 - INFO - Collect Fees TX: 0x1ca5feb99cd79a67e44121343e4429aa7fdd396f1b5c6b2118c5fecae4ada505
+2026-07-03 10:13:51,896 - INFO - Fees earned on closed position 5209156: 0.00010270 WETH + 0.0650 USDC (~0.000144 ETH)
+2026-07-03 10:13:56,342 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-03 10:13:57,151 - INFO - Current balances - WETH: 0.0273, USDC: 40.04
+2026-07-03 10:13:57,043 - INFO - Targeting ~0.0264 WETH balance for symmetric mint.
+2026-07-03 10:13:58,905 - INFO - Swapping 1.53 USDC to WETH...
+2026-07-03 10:13:59,508 - INFO - Swap TX: 0x47f865d10baba03f664a8c6d1e9e19a0d2fde7a7e89178c80717e7c0d128d091
+2026-07-03 10:14:02,594 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-03 10:14:03,218 - INFO - Minting new position from tick -202571 to -202131...
+2026-07-03 10:14:04,030 - INFO - Mint TX: 0x937ca560d2a7f0348598d5d65b3992243072853ea3e3f82b2b5c6802254a56fb
+2026-07-03 10:14:04,873 - INFO - Successfully minted new NFT: 5210949
+2026-07-03 10:14:05,194 - INFO - Account Value | Wallet: 0.0031 WETH + 1.07 USDC + 0.020248 ETH(native) | In-Position: 0.0140 WETH + 19.56 USDC | TOTAL: 0.050480 ETH (~$79.62)
+2026-07-03 10:14:05,635 - INFO - Discord webhook sent successfully.
+2026-07-03 10:14:06,652 - INFO - Sleeping for 60 seconds...
+2026-07-03 10:15:06,000 - INFO - [COMPACTED] 1682 in-range polls over 28h1m (until 2026-07-04 14:16:06) | tick -202554..-202121 | price ~1545.55..1613.94 USDC/WETH | bounds [-202571,-202131]
+2026-07-04 14:17:06,345 - INFO - Current Pool Tick: -202108 | Price: ~1616.04 USDC/WETH
+2026-07-04 14:17:06,216 - WARNING - Price out of bounds! Current: -202108. Bounds: [-202571, -202131]
+2026-07-04 14:17:07,380 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-04 14:17:07,671 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-04 14:17:08,050 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-04 14:17:09,490 - INFO - Approx Accrued Fees Value: 0.000073 ETH
+2026-07-04 14:17:10,885 - INFO - Decreasing 100% liquidity for token 5210949...
+2026-07-04 14:17:11,830 - INFO - Decrease Liquidity TX: 0x72318cf8370fa793a4027c5c19c7fbc2a8f1ba8252b2d822aad802c6aefb51f0
+2026-07-04 14:17:12,140 - INFO - Collecting fees for token 5210949...
+2026-07-04 14:17:13,497 - INFO - Collect Fees TX: 0x085d502f34249267dceec1f625dff7254ec0eafdb769632ca960a57341532b0b
+2026-07-04 14:17:13,289 - INFO - Fees earned on closed position 5210949: 0.00028649 WETH + 0.1706 USDC (~0.000392 ETH)
+2026-07-04 14:17:18,576 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-04 14:17:19,655 - INFO - Current balances - WETH: 0.0189, USDC: 32.67
+2026-07-04 14:17:19,467 - INFO - Targeting ~0.0196 WETH balance for symmetric mint.
+2026-07-04 14:17:20,818 - INFO - Swapping 1.05 USDC to WETH...
+2026-07-04 14:17:21,436 - INFO - Swap TX: 0x9f0104dec99dfc9ee92d6cbd18a10d7ba7f61c8d5ee23b4c7a61be05bb355ed6
+2026-07-04 14:17:24,306 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-04 14:17:25,240 - INFO - Minting new position from tick -202328 to -201888...
+2026-07-04 14:17:26,819 - INFO - Mint TX: 0x2a9acb9dd79a89798293c7788e978d805471ad4f6837530e4153f1fa9b69dbaf
+2026-07-04 14:17:26,879 - INFO - Successfully minted new NFT: 5211889
+2026-07-04 14:17:27,038 - INFO - Sleeping for 60 seconds...
+2026-07-04 14:18:27,000 - INFO - [COMPACTED] 218 in-range polls over 3h37m (until 2026-07-04 17:55:27) | tick -202478..-202048 | price ~1557.34..1625.76 USDC/WETH | bounds [-202328,-201888]
+2026-07-04 17:56:27,250 - INFO - Current Pool Tick: -202468 | Price: ~1558.90 USDC/WETH
+2026-07-04 17:56:27,907 - WARNING - Price out of bounds! Current: -202468. Bounds: [-202328, -201888]
+2026-07-04 17:56:28,542 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-04 17:56:28,920 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-04 17:56:29,240 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-04 17:56:30,947 - INFO - Approx Accrued Fees Value: 0.000065 ETH
+2026-07-04 17:56:31,427 - INFO - Decreasing 100% liquidity for token 5211889...
+2026-07-04 17:56:32,979 - INFO - Decrease Liquidity TX: 0x511ecd5ed7756c66fd2a3c5ce37d930264567437b5e2fa0cffc31db5038724ee
+2026-07-04 17:56:33,419 - INFO - Collecting fees for token 5211889...
+2026-07-04 17:56:34,295 - INFO - Collect Fees TX: 0x3e3bd79bf504ccbcc5b34ae695aa78d0e940e8f4dd92ecf00e9f8b9c82693de7
+2026-07-04 17:56:34,645 - INFO - Fees earned on closed position 5211889: 0.00029684 WETH + 0.3162 USDC (~0.000500 ETH)
+2026-07-04 17:56:39,351 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-04 17:56:40,211 - INFO - Current balances - WETH: 0.0153, USDC: 23.07
+2026-07-04 17:56:40,408 - INFO - Targeting ~0.0151 WETH balance for symmetric mint.
+2026-07-04 17:56:41,750 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-04 17:56:44,595 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-04 17:56:45,549 - INFO - Minting new position from tick -202688 to -202248...
+2026-07-04 17:56:46,571 - INFO - Mint TX: 0x3c9089a05c0a5315c4e1cc910588b37061af97f83bd704eb01061bcc3b60bc93
+2026-07-04 17:56:46,785 - INFO - Successfully minted new NFT: 5213358
+2026-07-04 17:56:47,459 - INFO - Account Value | Wallet: 0.0034 WETH + 5.88 USDC + 0.023299 ETH(native) | In-Position: 0.0079 WETH + 11.34 USDC | TOTAL: 0.045645 ETH (~$71.16)
+2026-07-04 17:56:47,583 - INFO - Discord webhook sent successfully.
+2026-07-04 17:56:48,053 - INFO - Sleeping for 60 seconds...
+2026-07-04 17:57:48,000 - INFO - [COMPACTED] 128 in-range polls over 2h7m (until 2026-07-04 20:04:48) | tick -202747..-202420 | price ~1516.01..1566.40 USDC/WETH | bounds [-202688,-202248]
+2026-07-04 20:05:48,808 - INFO - Current Pool Tick: -202746 | Price: ~1516.16 USDC/WETH
+2026-07-04 20:05:48,272 - WARNING - Price out of bounds! Current: -202746. Bounds: [-202688, -202248]
+2026-07-04 20:05:49,813 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-04 20:05:49,948 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-04 20:05:50,211 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-04 20:05:51,535 - INFO - Approx Accrued Fees Value: 0.000090 ETH
+2026-07-04 20:05:52,107 - INFO - Decreasing 100% liquidity for token 5213358...
+2026-07-04 20:05:53,306 - INFO - Decrease Liquidity TX: 0x25606ad327f28a0053ee1ba4dd67b2a0e0a64c03372074f94ab37d11a3319a14
+2026-07-04 20:05:54,217 - INFO - Collecting fees for token 5213358...
+2026-07-04 20:05:55,262 - INFO - Collect Fees TX: 0xe6c2af6cc4e26bc76b710aad2b9e72acc7f5bb33c97c147ff5e05dcd0a7952c8
+2026-07-04 20:05:55,422 - INFO - Fees earned on closed position 5213358: 0.00004267 WETH + 0.4258 USDC (~0.000324 ETH)
+2026-07-04 20:06:00,078 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-04 20:06:01,035 - INFO - Current balances - WETH: 0.0265, USDC: 37.74
+2026-07-04 20:06:01,914 - INFO - Targeting ~0.0257 WETH balance for symmetric mint.
+2026-07-04 20:06:02,107 - INFO - Swapping 1.18 USDC to WETH...
+2026-07-04 20:06:03,794 - INFO - Swap TX: 0xea6a9d81b31604f6084fd6d43888e37a60d1dfc80558e8ab37ae4f3e860d33c8
+2026-07-04 20:06:06,738 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-04 20:06:07,784 - INFO - Minting new position from tick -202966 to -202526...
+2026-07-04 20:06:08,101 - INFO - Mint TX: 0x16962f6feb776c9fe0837003b6d054c4b851825721bee4088201f83658b721f9
+2026-07-04 20:06:08,147 - INFO - Successfully minted new NFT: 5214349
+2026-07-04 20:06:09,557 - INFO - Sleeping for 60 seconds...
+2026-07-04 20:07:09,000 - INFO - [COMPACTED] 535 in-range polls over 8h54m (until 2026-07-05 05:01:09) | tick -203042..-202698 | price ~1471.94..1523.45 USDC/WETH | bounds [-202966,-202526]
+2026-07-05 05:02:09,214 - INFO - Current Pool Tick: -203011 | Price: ~1476.51 USDC/WETH
+2026-07-05 05:02:09,737 - WARNING - Price out of bounds! Current: -203011. Bounds: [-202966, -202526]
+2026-07-05 05:02:10,790 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-05 05:02:10,142 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-05 05:02:11,102 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-05 05:02:12,529 - INFO - Approx Accrued Fees Value: 0.000077 ETH
+2026-07-05 05:02:13,871 - INFO - Decreasing 100% liquidity for token 5214349...
+2026-07-05 05:02:14,172 - INFO - Decrease Liquidity TX: 0xefe48e4b844278a3509ff1dfc6675db3b15ae9d81ab65adf4c508cf45b96ab2c
+2026-07-05 05:02:15,568 - INFO - Collecting fees for token 5214349...
+2026-07-05 05:02:16,972 - INFO - Collect Fees TX: 0x555b035bc59e5d68502557829500dc5e14dc08a1bd652f910721277b65459e22
+2026-07-05 05:02:16,005 - INFO - Fees earned on closed position 5214349: 0.00021532 WETH + 0.2356 USDC (~0.000375 ETH)
+2026-07-05 05:02:21,711 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-05 05:02:22,047 - INFO - Current balances - WETH: 0.0168, USDC: 23.43
+2026-07-05 05:02:22,429 - INFO - Targeting ~0.0163 WETH balance for symmetric mint.
+2026-07-05 05:02:23,988 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-05 05:02:26,021 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-05 05:02:27,954 - INFO - Minting new position from tick -203231 to -202791...
+2026-07-05 05:02:28,618 - INFO - Mint TX: 0x4ef1ac8c3d1fd4c96b00a7e568d2ed47366d30892d9463cb8936e5efcbfd1d68
+2026-07-05 05:02:28,184 - INFO - Successfully minted new NFT: 5215946
+2026-07-05 05:02:29,046 - INFO - Sleeping for 60 seconds...
+2026-07-05 05:03:29,000 - INFO - [COMPACTED] 192 in-range polls over 3h11m (until 2026-07-05 08:14:29) | tick -203030..-202778 | price ~1473.71..1511.31 USDC/WETH | bounds [-203231,-202791]
+2026-07-05 08:15:29,462 - INFO - Current Pool Tick: -202785 | Price: ~1510.26 USDC/WETH
+2026-07-05 08:15:29,510 - WARNING - Price out of bounds! Current: -202785. Bounds: [-203231, -202791]
+2026-07-05 08:15:30,254 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-05 08:15:30,530 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-05 08:15:31,378 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-05 08:15:32,983 - INFO - Approx Accrued Fees Value: 0.000090 ETH
+2026-07-05 08:15:33,130 - INFO - Decreasing 100% liquidity for token 5215946...
+2026-07-05 08:15:34,030 - INFO - Decrease Liquidity TX: 0x7d1cced924b9f54185c55d40cdc2ed56bc476afcefe5bd0937851873a66244c0
+2026-07-05 08:15:35,004 - INFO - Collecting fees for token 5215946...
+2026-07-05 08:15:36,156 - INFO - Collect Fees TX: 0x2991ec429719269306fa4f41dac95490a4157a70fdd38c41bc402fb70edd3daf
+2026-07-05 08:15:36,750 - INFO - Fees earned on closed position 5215946: 0.00027004 WETH + 0.3945 USDC (~0.000531 ETH)
+2026-07-05 08:15:41,657 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-05 08:15:42,986 - INFO - Current balances - WETH: 0.0260, USDC: 38.50
+2026-07-05 08:15:42,789 - INFO - Targeting ~0.0257 WETH balance for symmetric mint.
+2026-07-05 08:15:43,297 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-05 08:15:46,869 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-05 08:15:47,866 - INFO - Minting new position from tick -203005 to -202565...
+2026-07-05 08:15:48,078 - INFO - Mint TX: 0x0979f835a726fac301fff652fb17d2514a26f66e1695998e908fd0ed47a20fda
+2026-07-05 08:15:48,805 - INFO - Successfully minted new NFT: 5216638
+2026-07-05 08:15:49,494 - INFO - Account Value | Wallet: 0.0006 WETH + 5.55 USDC + 0.021147 ETH(native) | In-Position: 0.0133 WETH + 19.03 USDC | TOTAL: 0.051313 ETH (~$77.50)
+2026-07-05 08:15:49,711 - INFO - Discord webhook sent successfully.
+2026-07-05 08:15:50,244 - INFO - Sleeping for 60 seconds...
+2026-07-05 08:16:50,000 - INFO - [COMPACTED] 332 in-range polls over 5h31m (until 2026-07-05 13:47:50) | tick -203020..-202747 | price ~1475.18..1516.01 USDC/WETH | bounds [-203005,-202565]
+2026-07-05 13:48:50,598 - INFO - Current Pool Tick: -203008 | Price: ~1476.95 USDC/WETH
+2026-07-05 13:48:50,848 - WARNING - Price out of bounds! Current: -203008. Bounds: [-203005, -202565]
+2026-07-05 13:48:51,643 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-05 13:48:51,779 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-05 13:48:52,561 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-05 13:48:53,673 - ERROR - Error in execution loop: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+Traceback (most recent call last):
+  File "main.py", line 244, in main
+    tx_mint, new_token_id, gas_mint = client.mint_position(
+  File "uniswap_client.py", line 176, in mint_position
+    tx_hash, gas_mint = self._sign_and_send(tx)
+  File "uniswap_client.py", line 219, in _sign_and_send
+    tx_hash = self.w3.eth.send_raw_transaction(signed_tx.rawTransaction)
+ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+2026-07-05 13:49:53,442 - INFO - Current Pool Tick: -203008 | Price: ~1476.95 USDC/WETH
+2026-07-05 13:49:53,001 - WARNING - Price out of bounds! Current: -203008. Bounds: [-203005, -202565]
+2026-07-05 13:49:54,172 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-05 13:49:55,734 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-05 13:49:56,828 - INFO - Approx Accrued Fees Value: 0.000062 ETH
+2026-07-05 13:49:57,877 - INFO - Decreasing 100% liquidity for token 5216638...
+2026-07-05 13:49:58,479 - INFO - Decrease Liquidity TX: 0x172b4a80e694173eef9debb392d85604ac83d5775d0bc85edf963e60cc562b22
+2026-07-05 13:49:59,553 - INFO - Collecting fees for token 5216638...
+2026-07-05 13:50:00,537 - INFO - Collect Fees TX: 0x494cba9d0d474e47f3e0457f11da8e18eea82edfaa621e6e2b2af19bc5c68ed6
+2026-07-05 13:50:00,017 - INFO - Fees earned on closed position 5216638: 0.00002754 WETH + 0.1018 USDC (~0.000096 ETH)
+2026-07-05 13:50:05,701 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-05 13:50:06,490 - INFO - Current balances - WETH: 0.0243, USDC: 34.28
+2026-07-05 13:50:06,408 - INFO - Targeting ~0.0237 WETH balance for symmetric mint.
+2026-07-05 13:50:07,081 - INFO - Balances are roughly symmetric, skipping swap.
+2026-07-05 13:50:10,154 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-05 13:50:11,243 - INFO - Minting new position from tick -203228 to -202788...
+2026-07-05 13:50:12,659 - INFO - Mint TX: 0xc3530a234c340f0cc131e47f44c778d9e17a1dfaed76abe0fe73563aaa1ae1b4
+2026-07-05 13:50:12,537 - INFO - Successfully minted new NFT: 5217421
+2026-07-05 13:50:13,269 - INFO - Account Value | Wallet: 0.0026 WETH + 5.32 USDC + 0.014453 ETH(native) | In-Position: 0.0119 WETH + 17.58 USDC | TOTAL: 0.044495 ETH (~$65.72)
+2026-07-05 13:50:13,045 - INFO - Discord webhook sent successfully.
+2026-07-05 13:50:14,318 - INFO - Sleeping for 60 seconds...
+2026-07-05 13:51:14,000 - INFO - [COMPACTED] 819 in-range polls over 13h38m (until 2026-07-06 03:29:14) | tick -203236..-202821 | price ~1443.66..1504.83 USDC/WETH | bounds [-203228,-202788]
+2026-07-06 03:30:14,892 - INFO - Current Pool Tick: -203247 | Price: ~1442.07 USDC/WETH
+2026-07-06 03:30:14,355 - WARNING - Price out of bounds! Current: -203247. Bounds: [-203228, -202788]
+2026-07-06 03:30:15,933 - WARNING - Position is OUT OF BOUNDS. Forcing rebalance despite low fees to restore active liquidity.
+2026-07-06 03:30:15,735 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-06 03:30:16,225 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-06 03:30:17,848 - ERROR - Error in execution loop: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+Traceback (most recent call last):
+  File "main.py", line 244, in main
+    tx_mint, new_token_id, gas_mint = client.mint_position(
+  File "uniswap_client.py", line 176, in mint_position
+    tx_hash, gas_mint = self._sign_and_send(tx)
+  File "uniswap_client.py", line 219, in _sign_and_send
+    tx_hash = self.w3.eth.send_raw_transaction(signed_tx.rawTransaction)
+ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for delegated accounts'}
+2026-07-06 03:31:17,883 - INFO - Current Pool Tick: -203247 | Price: ~1442.07 USDC/WETH
+2026-07-06 03:31:17,090 - WARNING - Price out of bounds! Current: -203247. Bounds: [-203228, -202788]
+2026-07-06 03:31:18,037 - INFO - --- REBALANCE TRIGGERED ---
+2026-07-06 03:31:19,357 - INFO - Estimated Rebalance Gas Cost: 0.000005 ETH
+2026-07-06 03:31:20,759 - INFO - Approx Accrued Fees Value: 0.000064 ETH
+2026-07-06 03:31:21,250 - INFO - Decreasing 100% liquidity for token 5217421...
+2026-07-06 03:31:22,491 - INFO - Decrease Liquidity TX: 0x0df6e943394d7fdb03cfdf3ffc46d7db02c5ec555ddde06ec2ca550e97a34aaf
+2026-07-06 03:31:23,476 - INFO - Collecting fees for token 5217421...
+2026-07-06 03:31:24,677 - INFO - Collect Fees TX: 0x4dafc906b0a0293e3caf624bcb2e239d11b105885efbe170460334a02c1f850c
+2026-07-06 03:31:24,185 - INFO - Fees earned on closed position 5217421: 0.00023223 WETH + 0.2133 USDC (~0.000380 ETH)
+2026-07-06 03:31:29,165 - INFO - Waiting for RPC nodes to sync balances...
+2026-07-06 03:31:30,232 - INFO - Current balances - WETH: 0.0254, USDC: 39.82
+2026-07-06 03:31:30,871 - INFO - Targeting ~0.0265 WETH balance for symmetric mint.
+2026-07-06 03:31:31,193 - INFO - Swapping 1.56 USDC to WETH...
+2026-07-06 03:31:32,849 - INFO - Swap TX: 0xd630c510f60485cd48eb7f90af289cbdf81cf6b98b78a28cddb68697bd5df6dc
+2026-07-06 03:31:35,306 - INFO - Waiting for RPC nodes to sync balances after swap...
+2026-07-06 03:31:36,530 - INFO - Minting new position from tick -203467 to -203027...
+2026-07-06 03:31:37,673 - INFO - Mint TX: 0xa740efbf0975d6897da1b09a1b158ce501e68561ee7f4a8b0702d4ab3b1409a0
+2026-07-06 03:31:37,982 - INFO - Successfully minted new NFT: 5218578
+2026-07-06 03:31:38,271 - INFO - Account Value | Wallet: 0.0016 WETH + 2.39 USDC + 0.027694 ETH(native) | In-Position: 0.0124 WETH + 19.85 USDC | TOTAL: 0.057065 ETH (~$82.29)
+2026-07-06 03:31:38,790 - INFO - Discord webhook sent successfully.
+2026-07-06 03:31:39,700 - INFO - Sleeping for 60 seconds...
+2026-07-06 03:32:39,000 - INFO - [COMPACTED] 347 in-range polls over 5h46m (until 2026-07-06 09:18:39) | tick -203457..-203238 | price ~1412.11..1443.37 USDC/WETH | bounds [-203467,-203027]

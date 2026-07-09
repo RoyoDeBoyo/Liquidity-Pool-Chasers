@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Weekly report orchestrator: compact a snapshot of bot.log, have Claude turn
-it into a PDF, and post that PDF to Discord.
+"""Weekly report orchestrator: compact a snapshot of bot.log and have Claude
+turn it into a PDF.
 
 bot.log is NEVER modified — the full uncompressed log is kept intact so it can be
 mined for profitability analysis. On each run this script:
@@ -13,18 +13,16 @@ mined for profitability analysis. On each run this script:
      sandboxed with reports/ as its working directory (the rest of the repo,
      including .env, is outside its project scope) and --permission-mode
      acceptEdits so writes don't block; it may only run its own generator script.
-  3. Posts the finished PDF to the Discord webhook (config.DISCORD_WEBHOOK) with
-     a titled embed.
 
 Usage:
     python weekly_report.py [--repo DIR] [--log PATH] [--compact-out PATH]
                             [--model NAME] [--report-only PATH]
-                            [--dry-run] [--no-discord]
+                            [--dry-run]
 
 Example crontab (runs every Sunday at 00:10 server time, from the project venv):
-    10 0 * * 0 cd /home/ubuntu/LP-trade && \
-        /home/ubuntu/LP-trade/.venv/bin/python weekly_report.py \
-        >> /home/ubuntu/LP-trade/reports/_orchestrator.log 2>&1
+    10 0 * * 0 cd /path/to/project && \
+        /path/to/project/.venv/bin/python weekly_report.py \
+        >> /path/to/project/reports/_orchestrator.log 2>&1
   Cron fields are: minute hour day-of-month month day-of-week. "10 0 * * 0"
   means minute=10, hour=0, any day, any month, day-of-week=0 (Sunday).
 
@@ -247,7 +245,7 @@ def _safe_remove(path):
         pass
 
 
-def _deliver(report_path, ok, repo, no_discord):
+def _deliver(report_path, ok, repo):
     """Shared success/delivery handling. Returns a process exit code."""
     if not (ok and os.path.exists(report_path)):
         log("Report generation did not produce the expected PDF; check Claude output above.")
@@ -266,9 +264,7 @@ def main(argv):
                              "(default: <repo>/bot.compact.log). bot.log is never modified.")
     parser.add_argument("--model", default=None, help="Optional model for `claude -p`")
     parser.add_argument("--dry-run", action="store_true",
-                        help="Compact only; do not invoke Claude or post to Discord")
-    parser.add_argument("--no-discord", action="store_true",
-                        help="Generate the PDF but do not post it to Discord")
+                        help="Compact only; do not invoke Claude")
     parser.add_argument("--report-only", default=None, metavar="PATH",
                         help="Skip compaction and generate the report directly "
                              "from PATH (e.g. an already-compacted bot.compact.log).")
@@ -290,7 +286,7 @@ def main(argv):
             log(f"Source log {source_log} not found; aborting.")
             return 1
         ok = run_claude_report(repo, reports_dir, source_log, report_path, args.model)
-        return _deliver(report_path, ok, repo, args.no_discord)
+        return _deliver(report_path, ok, repo)
 
     log(f"Log:  {log_path}")
     if not os.path.exists(log_path):
@@ -306,13 +302,13 @@ def main(argv):
         f"({nbytes:,} bytes) at {compact_out}.")
 
     if args.dry_run:
-        log("Dry run: skipping Claude report generation and Discord upload.")
+        log("Dry run: skipping Claude report generation.")
         return 0
 
     # 2. Probe Claude to build the PDF from the compacted copy.
     ok = run_claude_report(repo, reports_dir, compact_out, report_path, args.model)
-    # 3. Deliver: log + post to Discord.
-    return _deliver(report_path, ok, repo, args.no_discord)
+    # 3. Deliver: log the result.
+    return _deliver(report_path, ok, repo)
 
 
 if __name__ == "__main__":

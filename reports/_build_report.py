@@ -215,7 +215,7 @@ def main():
                 max_until = until_ts
             continue
 
-        # all other lines are non-material (waiting, balances, sleeping, discord, etc.)
+        # all other lines are non-material (waiting, balances, sleeping, etc.)
 
     events.sort(key=lambda e: e[0])
 

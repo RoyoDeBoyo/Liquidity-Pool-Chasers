@@ -40,7 +40,7 @@ format is the only thing the reporting pipeline (and this showcase) needs.
 The included [`reports/`](reports/) PDF was produced by running:
 
 ```bash
-python weekly_report.py --report-only bot.compact.log --no-discord
+python weekly_report.py --report-only bot.compact.log
 ```
 
 This reads the compacted log, prompts an LLM with the event vocabulary it
@@ -54,7 +54,7 @@ breakdown, chronological event timeline, and an errors/incidents section.
 
 ```bash
 python compact_log.py bot.compact.log -   # inspect the compaction logic on the sample log
-python weekly_report.py --report-only bot.compact.log --no-discord
+python weekly_report.py --report-only bot.compact.log
 ```
 
 These three files have no third-party dependencies of their own (standard

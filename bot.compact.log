@@ -88,7 +88,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-01 14:19:14,903 - INFO - Mint TX: 0xa53e1f7077e67fac6c50b02b0349e6b106695785a756058304c3a69e7bb5d234
 2026-07-01 14:19:14,813 - INFO - Successfully minted new NFT: 5205774
 2026-07-01 14:19:15,943 - INFO - Account Value | Wallet: 0.0024 WETH + 4.32 USDC + 0.016359 ETH(native) | In-Position: 0.0102 WETH + 16.40 USDC | TOTAL: 0.041140 ETH (~$69.50)
-2026-07-01 14:19:15,047 - INFO - Discord webhook sent successfully.
+2026-07-01 14:19:15,047 - INFO - Alert notification sent successfully.
 2026-07-01 14:19:16,781 - INFO - Sleeping for 60 seconds...
 2026-07-01 14:20:16,000 - INFO - [COMPACTED] 719 in-range polls over 11h58m (until 2026-07-02 02:18:16) | tick -201889..-201452 | price ~1651.82..1725.60 USDC/WETH | bounds [-201884,-201444]
 2026-07-02 02:19:16,246 - INFO - Current Pool Tick: -201914 | Price: ~1647.69 USDC/WETH
@@ -124,7 +124,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-02 02:20:38,514 - INFO - Mint TX: 0x52428c29ed68512da956bdff5dbc0624aa04e4fa3d80e4e3166d5c6b660bb099
 2026-07-02 02:20:38,716 - INFO - Successfully minted new NFT: 5206684
 2026-07-02 02:20:39,997 - INFO - Account Value | Wallet: 0.0040 WETH + 2.78 USDC + 0.017035 ETH(native) | In-Position: 0.0084 WETH + 13.17 USDC | TOTAL: 0.039147 ETH (~$64.50)
-2026-07-02 02:20:39,783 - INFO - Discord webhook sent successfully.
+2026-07-02 02:20:39,783 - INFO - Alert notification sent successfully.
 2026-07-02 02:20:40,343 - INFO - Sleeping for 60 seconds...
 2026-07-02 02:21:40,000 - INFO - [COMPACTED] 742 in-range polls over 12h21m (until 2026-07-02 14:42:40) | tick -202146..-201768 | price ~1609.91..1671.92 USDC/WETH | bounds [-202134,-201694]
 2026-07-02 14:43:40,723 - INFO - Current Pool Tick: -202137 | Price: ~1611.36 USDC/WETH
@@ -148,7 +148,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-02 14:44:00,936 - INFO - Mint TX: 0x59644a1294bec5e0465992576d274b0f5b3fc6fce73c4a4ca9dc2bf0757bba0c
 2026-07-02 14:44:00,661 - INFO - Successfully minted new NFT: 5207400
 2026-07-02 14:44:01,184 - INFO - Account Value | Wallet: 0.0022 WETH + 0.74 USDC + 0.016039 ETH(native) | In-Position: 0.0112 WETH + 19.76 USDC | TOTAL: 0.042201 ETH (~$68.00)
-2026-07-02 14:44:01,435 - INFO - Discord webhook sent successfully.
+2026-07-02 14:44:01,435 - INFO - Alert notification sent successfully.
 2026-07-02 14:44:02,154 - INFO - Sleeping for 60 seconds...
 2026-07-02 14:45:02,000 - INFO - [COMPACTED] 533 in-range polls over 8h52m (until 2026-07-02 23:37:02) | tick -202279..-201839 | price ~1588.64..1660.10 USDC/WETH | bounds [-202357,-201917]
 2026-07-02 23:38:02,441 - INFO - Current Pool Tick: -201846 | Price: ~1658.93 USDC/WETH
@@ -171,7 +171,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-02 23:38:21,972 - INFO - Mint TX: 0xce32a7b47f6c1b1f32ac69a4e69dcdc2f0f3afc9f9116295a1019c6b1d5b163e
 2026-07-02 23:38:21,913 - INFO - Successfully minted new NFT: 5208560
 2026-07-02 23:38:22,046 - INFO - Account Value | Wallet: 0.0016 WETH + 4.43 USDC + 0.019906 ETH(native) | In-Position: 0.0100 WETH + 16.29 USDC | TOTAL: 0.044007 ETH (~$73.00)
-2026-07-02 23:38:22,944 - INFO - Discord webhook sent successfully.
+2026-07-02 23:38:22,944 - INFO - Alert notification sent successfully.
 2026-07-02 23:38:23,390 - INFO - Sleeping for 60 seconds...
 2026-07-02 23:39:23,000 - INFO - [COMPACTED] 521 in-range polls over 8h40m (until 2026-07-03 08:19:23) | tick -202128..-201747 | price ~1612.81..1675.44 USDC/WETH | bounds [-202066,-201626]
 2026-07-03 08:20:23,475 - INFO - Current Pool Tick: -202127 | Price: ~1612.97 USDC/WETH
@@ -194,7 +194,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-03 08:20:42,373 - INFO - Mint TX: 0xdee4cc086fdaa0fce6b42c5c66abc8797cf072e0cbbc0fded2d8b78b8f55761c
 2026-07-03 08:20:42,778 - INFO - Successfully minted new NFT: 5209156
 2026-07-03 08:20:43,537 - INFO - Account Value | Wallet: 0.0030 WETH + 1.37 USDC + 0.022309 ETH(native) | In-Position: 0.0117 WETH + 17.75 USDC | TOTAL: 0.048810 ETH (~$78.73)
-2026-07-03 08:20:43,954 - INFO - Discord webhook sent successfully.
+2026-07-03 08:20:43,954 - INFO - Alert notification sent successfully.
 2026-07-03 08:20:44,261 - INFO - Sleeping for 60 seconds...
 2026-07-03 08:21:44,000 - INFO - [COMPACTED] 112 in-range polls over 1h51m (until 2026-07-03 10:12:44) | tick -202361..-202116 | price ~1575.67..1614.74 USDC/WETH | bounds [-202347,-201907]
 2026-07-03 10:13:44,793 - INFO - Current Pool Tick: -202351 | Price: ~1577.24 USDC/WETH
@@ -218,7 +218,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-03 10:14:04,030 - INFO - Mint TX: 0x937ca560d2a7f0348598d5d65b3992243072853ea3e3f82b2b5c6802254a56fb
 2026-07-03 10:14:04,873 - INFO - Successfully minted new NFT: 5210949
 2026-07-03 10:14:05,194 - INFO - Account Value | Wallet: 0.0031 WETH + 1.07 USDC + 0.020248 ETH(native) | In-Position: 0.0140 WETH + 19.56 USDC | TOTAL: 0.050480 ETH (~$79.62)
-2026-07-03 10:14:05,635 - INFO - Discord webhook sent successfully.
+2026-07-03 10:14:05,635 - INFO - Alert notification sent successfully.
 2026-07-03 10:14:06,652 - INFO - Sleeping for 60 seconds...
 2026-07-03 10:15:06,000 - INFO - [COMPACTED] 1682 in-range polls over 28h1m (until 2026-07-04 14:16:06) | tick -202554..-202121 | price ~1545.55..1613.94 USDC/WETH | bounds [-202571,-202131]
 2026-07-04 14:17:06,345 - INFO - Current Pool Tick: -202108 | Price: ~1616.04 USDC/WETH
@@ -263,7 +263,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-04 17:56:46,571 - INFO - Mint TX: 0x3c9089a05c0a5315c4e1cc910588b37061af97f83bd704eb01061bcc3b60bc93
 2026-07-04 17:56:46,785 - INFO - Successfully minted new NFT: 5213358
 2026-07-04 17:56:47,459 - INFO - Account Value | Wallet: 0.0034 WETH + 5.88 USDC + 0.023299 ETH(native) | In-Position: 0.0079 WETH + 11.34 USDC | TOTAL: 0.045645 ETH (~$71.16)
-2026-07-04 17:56:47,583 - INFO - Discord webhook sent successfully.
+2026-07-04 17:56:47,583 - INFO - Alert notification sent successfully.
 2026-07-04 17:56:48,053 - INFO - Sleeping for 60 seconds...
 2026-07-04 17:57:48,000 - INFO - [COMPACTED] 128 in-range polls over 2h7m (until 2026-07-04 20:04:48) | tick -202747..-202420 | price ~1516.01..1566.40 USDC/WETH | bounds [-202688,-202248]
 2026-07-04 20:05:48,808 - INFO - Current Pool Tick: -202746 | Price: ~1516.16 USDC/WETH
@@ -329,7 +329,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-05 08:15:48,078 - INFO - Mint TX: 0x0979f835a726fac301fff652fb17d2514a26f66e1695998e908fd0ed47a20fda
 2026-07-05 08:15:48,805 - INFO - Successfully minted new NFT: 5216638
 2026-07-05 08:15:49,494 - INFO - Account Value | Wallet: 0.0006 WETH + 5.55 USDC + 0.021147 ETH(native) | In-Position: 0.0133 WETH + 19.03 USDC | TOTAL: 0.051313 ETH (~$77.50)
-2026-07-05 08:15:49,711 - INFO - Discord webhook sent successfully.
+2026-07-05 08:15:49,711 - INFO - Alert notification sent successfully.
 2026-07-05 08:15:50,244 - INFO - Sleeping for 60 seconds...
 2026-07-05 08:16:50,000 - INFO - [COMPACTED] 332 in-range polls over 5h31m (until 2026-07-05 13:47:50) | tick -203020..-202747 | price ~1475.18..1516.01 USDC/WETH | bounds [-203005,-202565]
 2026-07-05 13:48:50,598 - INFO - Current Pool Tick: -203008 | Price: ~1476.95 USDC/WETH
@@ -365,7 +365,7 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-05 13:50:12,659 - INFO - Mint TX: 0xc3530a234c340f0cc131e47f44c778d9e17a1dfaed76abe0fe73563aaa1ae1b4
 2026-07-05 13:50:12,537 - INFO - Successfully minted new NFT: 5217421
 2026-07-05 13:50:13,269 - INFO - Account Value | Wallet: 0.0026 WETH + 5.32 USDC + 0.014453 ETH(native) | In-Position: 0.0119 WETH + 17.58 USDC | TOTAL: 0.044495 ETH (~$65.72)
-2026-07-05 13:50:13,045 - INFO - Discord webhook sent successfully.
+2026-07-05 13:50:13,045 - INFO - Alert notification sent successfully.
 2026-07-05 13:50:14,318 - INFO - Sleeping for 60 seconds...
 2026-07-05 13:51:14,000 - INFO - [COMPACTED] 819 in-range polls over 13h38m (until 2026-07-06 03:29:14) | tick -203236..-202821 | price ~1443.66..1504.83 USDC/WETH | bounds [-203228,-202788]
 2026-07-06 03:30:14,892 - INFO - Current Pool Tick: -203247 | Price: ~1442.07 USDC/WETH
@@ -402,6 +402,6 @@ ValueError: {'code': -32000, 'message': 'in-flight transaction limit reached for
 2026-07-06 03:31:37,673 - INFO - Mint TX: 0xa740efbf0975d6897da1b09a1b158ce501e68561ee7f4a8b0702d4ab3b1409a0
 2026-07-06 03:31:37,982 - INFO - Successfully minted new NFT: 5218578
 2026-07-06 03:31:38,271 - INFO - Account Value | Wallet: 0.0016 WETH + 2.39 USDC + 0.027694 ETH(native) | In-Position: 0.0124 WETH + 19.85 USDC | TOTAL: 0.057065 ETH (~$82.29)
-2026-07-06 03:31:38,790 - INFO - Discord webhook sent successfully.
+2026-07-06 03:31:38,790 - INFO - Alert notification sent successfully.
 2026-07-06 03:31:39,700 - INFO - Sleeping for 60 seconds...
 2026-07-06 03:32:39,000 - INFO - [COMPACTED] 347 in-range polls over 5h46m (until 2026-07-06 09:18:39) | tick -203457..-203238 | price ~1412.11..1443.37 USDC/WETH | bounds [-203467,-203027]
